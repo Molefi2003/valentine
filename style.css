@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+    font-family: 'Arial', sans-serif;
+    overflow: hidden;
+}
+
+#container {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    width: 400px;
+}
+
+h1 { color: #d00000; font-size: 1.8rem; margin-bottom: 20px; }
+
+.music-player { margin-bottom: 20px; border-radius: 10px; overflow: hidden; }
+
+.btn-group { display: flex; justify-content: space-around; margin-top: 20px; height: 50px; }
+
+button {
+    padding: 10px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+}
+
+#yesBtn { background-color: #ff4d6d; color: white; transition: 0.3s; }
+#yesBtn:hover { transform: scale(1.1); }
+
+#noBtn { background-color: #adb5bd; color: white; position: absolute; }
